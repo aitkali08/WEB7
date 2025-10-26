@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Aitkali Shilten - Web Developer Portfolio</title>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+		/>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!-- Header & Navigation -->
+		<header>
+			<div class="container">
+				<nav>
+					<div class="logo">Aitkali<span> Shilten</span></div>
+					<button class="menu-toggle" id="menuToggle">
+						<i class="fas fa-bars"></i>
+					</button>
+					<ul class="nav-links" id="navLinks">
+						<li><a href="#home">Home</a></li>
+						<li><a href="#about">About</a></li>
+						<li><a href="#skills">Skills</a></li>
+						<li><a href="#portfolio">Portfolio</a></li>
+						<li><a href="#testimonials">Testimonials</a></li>
+						<li><a href="#contact">Contact</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<!-- Hero Section -->
+		<section class="hero" id="home">
+			<div class="container">
+				<h1>Aitkali Shilten</h1>
+				<p>Full Stack Web Developer & UI/UX Designer</p>
+				<p>Creating beautiful, functional, and user-friendly web experiences</p>
+				<div class="hero-btns">
+					<a href="#portfolio" class="btn">View My Work</a>
+					<a href="#contact" class="btn btn-accent">Get In Touch</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- About Section -->
+		<section class="about" id="about">
+			<div class="container">
+				<h2>About Me</h2>
+				<div class="about-content">
+					<div class="about-text">
+						<p>
+							Hello! I'm Aitkali, a passionate web developer with over 2 years
+							of experience creating digital solutions for businesses of all
+							sizes.
+						</p>
+						<p>
+							I specialize in front-end development with expertise in HTML, CSS,
+							JavaScript, and jQuery, along with back-end technologies like
+							Node.js and PHP.
+						</p>
+						<p>
+							When I'm not coding, you can find me hiking, reading tech blogs,
+							or experimenting with new frameworks and libraries.
+						</p>
+						<div class="about-btns">
+							<button id="readMore" class="btn">Read More</button>
+						</div>
+						<div id="moreText" style="display: none">
+							<p>
+								I graduated with a Software Engineering degree from Astana IT
+								University and have worked with various startups and established
+								companies.
+							</p>
+							<p>
+								My approach to development focuses on clean code, responsive
+								design, and optimal user experience.
+							</p>
+						</div>
+					</div>
+					<div class="about-image">
+						<img src="bradPit.jpg" alt="Aitkali Shilten" />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Skills Section -->
+		<section class="skills" id="skills">
+			<div class="container">
+				<h2>My Skills</h2>
+				<div class="skills-container">
+					<div class="skill-category">
+						<h3>Frontend</h3>
+						<div class="skill-item">
+							<p>HTML/CSS</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="95"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>JavaScript</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="90"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>jQuery</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="85"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>React</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="80"></div>
+							</div>
+						</div>
+					</div>
+					<div class="skill-category">
+						<h3>Backend</h3>
+						<div class="skill-item">
+							<p>Node.js</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="85"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>PHP</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="75"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>Python</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="70"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>MySQL</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="80"></div>
+							</div>
+						</div>
+					</div>
+					<div class="skill-category">
+						<h3>Tools & Others</h3>
+						<div class="skill-item">
+							<p>Git</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="90"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>UI/UX Design</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="75"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>Photoshop</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="70"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<p>Project Management</p>
+							<div class="skill-bar">
+								<div class="skill-level" data-level="80"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Portfolio Section -->
+		<section class="portfolio" id="portfolio">
+			<div class="container">
+				<h2>My Portfolio</h2>
+				<div class="portfolio-filters">
+					<button class="filter-btn active" data-filter="all">All</button>
+					<button class="filter-btn" data-filter="web">Web Design</button>
+					<button class="filter-btn" data-filter="app">Web Apps</button>
+					<button class="filter-btn" data-filter="ui">UI/UX</button>
+				</div>
+				<div class="portfolio-grid">
+					<div class="portfolio-item" data-category="web">
+						<div class="portfolio-img">
+							<img
+								src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80"
+								alt="E-commerce Website"
+							/>
+						</div>
+						<div class="portfolio-info">
+							<h3>E-commerce Website</h3>
+							<p>
+								Fully responsive online store with shopping cart and payment
+								integration
+							</p>
+							<button class="btn view-project">View Project</button>
+						</div>
+					</div>
+					<div class="portfolio-item" data-category="app">
+						<div class="portfolio-img">
+							<img
+								src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+								alt="Task Management App"
+							/>
+						</div>
+						<div class="portfolio-info">
+							<h3>Task Management App</h3>
+							<p>
+								Productivity application with drag-and-drop functionality and
+								team collaboration
+							</p>
+							<button class="btn view-project">View Project</button>
+						</div>
+					</div>
+					<div class="portfolio-item" data-category="ui">
+						<div class="portfolio-img">
+							<img
+								src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1100&q=80"
+								alt="Mobile App UI"
+							/>
+						</div>
+						<div class="portfolio-info">
+							<h3>Mobile Banking App UI</h3>
+							<p>User interface design for a modern banking application</p>
+							<button class="btn view-project">View Project</button>
+						</div>
+					</div>
+					<div class="portfolio-item" data-category="web">
+						<div class="portfolio-img">
+							<img
+								src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+								alt="Corporate Website"
+							/>
+						</div>
+						<div class="portfolio-info">
+							<h3>Corporate Website</h3>
+							<p>Business website with CMS integration and responsive design</p>
+							<button class="btn view-project">View Project</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Testimonials Section -->
+		<section class="testimonials" id="testimonials">
+			<div class="container">
+				<h2>What Clients Say</h2>
+				<div class="testimonial-slider">
+					<div class="testimonial active">
+						<p class="testimonial-text">
+							"John delivered an outstanding website for our company. His
+							attention to detail and communication throughout the project were
+							exceptional."
+						</p>
+						<p class="testimonial-author">
+							- Sarah Johnson, CEO at TechSolutions
+						</p>
+					</div>
+					<div class="testimonial">
+						<p class="testimonial-text">
+							"Working with John was a pleasure. He understood our vision and
+							brought it to life with a beautiful, functional website that
+							exceeded our expectations."
+						</p>
+						<p class="testimonial-author">
+							- Michael Brown, Marketing Director at InnovateCo
+						</p>
+					</div>
+					<div class="testimonial">
+						<p class="testimonial-text">
+							"John's expertise in jQuery and frontend development helped us
+							create an interactive user experience that our customers love."
+						</p>
+						<p class="testimonial-author">
+							- Emily Davis, Product Manager at StartupXYZ
+						</p>
+					</div>
+				</div>
+				<div class="testimonial-nav">
+					<button class="btn prev-testimonial">
+						<i class="fas fa-chevron-left"></i> Prev
+					</button>
+					<button class="btn next-testimonial">
+						Next <i class="fas fa-chevron-right"></i>
+					</button>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact Section -->
+		<section class="contact" id="contact">
+			<div class="container">
+				<h2>Get In Touch</h2>
+				<div class="contact-container">
+					<div class="contact-info">
+						<h3>Contact Information</h3>
+						<div class="contact-item">
+							<i class="fas fa-map-marker-alt"></i>
+							<p>Astana city, Kabanbay batyr 60a/6</p>
+						</div>
+						<div class="contact-item">
+							<i class="fas fa-phone"></i>
+							<p>+7 (747) 777-77-77</p>
+						</div>
+						<div class="contact-item">
+							<i class="fas fa-envelope"></i>
+							<p>aitkali@gmail.com</p>
+						</div>
+						<div class="contact-item">
+							<i class="fas fa-globe"></i>
+							<p>www.aitkaliportfolio.com</p>
+						</div>
+						<div class="social-links">
+							<a href="#"><i class="fab fa-linkedin"></i></a>
+							<a href="#"><i class="fab fa-github"></i></a>
+							<a href="#"><i class="fab fa-twitter"></i></a>
+							<a href="#"><i class="fab fa-instagram"></i></a>
+						</div>
+					</div>
+					<div class="contact-form">
+						<form id="contactForm">
+							<div class="form-group">
+								<label for="name">Name</label>
+								<input type="text" id="name" class="form-control" required />
+							</div>
+							<div class="form-group">
+								<label for="email">Email</label>
+								<input type="email" id="email" class="form-control" required />
+							</div>
+							<div class="form-group">
+								<label for="subject">Subject</label>
+								<input type="text" id="subject" class="form-control" required />
+							</div>
+							<div class="form-group">
+								<label for="message">Message</label>
+								<textarea id="message" class="form-control" required></textarea>
+							</div>
+							<button type="submit" class="btn btn-accent">Send Message</button>
+						</form>
+						<div
+							id="formMessage"
+							style="
+								display: none;
+								margin-top: 20px;
+								padding: 10px;
+								background: #d4edda;
+								color: #155724;
+								border-radius: 5px;
+							"
+						></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer>
+			<div class="container">
+				<p>&copy; 2025 Aitkali Shilten. All Rights Reserved.</p>
+				<div class="social-links">
+					<a href="#"><i class="fab fa-linkedin"></i></a>
+					<a href="#"><i class="fab fa-github"></i></a>
+					<a href="#"><i class="fab fa-twitter"></i></a>
+					<a href="#"><i class="fab fa-instagram"></i></a>
+				</div>
+			</div>
+		</footer>
+
+		<!-- Back to Top Button -->
+		<div class="back-to-top" id="backToTop">
+			<i class="fas fa-chevron-up"></i>
+		</div>
+
+		<!-- jQuery CDN -->
+		<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+		<script src="script.js"></script>
+	</body>
+</html>
